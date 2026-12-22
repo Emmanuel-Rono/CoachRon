@@ -5,6 +5,7 @@ from app.prompts.coach_prompt import Coach_Ron_System_Prompt
 from app.schemas.coach import CoachResponse
 from app.services.ollama_client import get_ollama_client
 
+#Define a service class to handle coaching-related operations
 class CoachingService:
     def __init__(self):
         model= get_ollama_client()
